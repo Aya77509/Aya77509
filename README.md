@@ -24,15 +24,7 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Aya77509&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views">
-  <a href="https://github.com/Aya77509?tab=followers">
-    <img src="https://img.shields.io/github/followers/Aya77509?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=1C1C2E" alt="Followers">
-  </a>
-  <a href="https://github.com/Aya77509?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Aya77509?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=FF69B4&labelColor=1C1C2E" alt="GitHub Stars">
-  </a>
-</p>
+
 
 <br>
 
