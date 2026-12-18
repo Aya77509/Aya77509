@@ -60,48 +60,73 @@
 </table>
 
 
-<h2 align="center">Tech Stack & Tools</h2>
 
+<!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
+
+<h2 align="center">୨୧ Tech Stack & Skills</h2>
+
+<h3 align="center">Programming Languages</h3>
 <p align="center">
-  <b>Programming Languages</b><br><br>
-  <img src="https://skillicons.dev/icons?i=python,java,php,r,c,js&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,java,php,c,js,r" />
 </p>
 
+<h3 align="center">Web & Mobile Development</h3>
 <p align="center">
-  <b>Web & Mobile Development</b><br><br>
-  <img src="https://skillicons.dev/icons?i=html,css,spring,nodejs,react,androidstudio&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,spring,nodejs,react,androidstudio" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/REST_APIs-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/XML-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/JSON-555555?style=flat-square" />
 </p>
 
+<h3 align="center">AI, Machine Learning & Data</h3>
 <p align="center">
-  <b>AI, Machine Learning & Data</b><br><br>
-  <img src="https://skillicons.dev/icons?i=pytorch,huggingface&theme=dark" />
-  <br>
-  <sub>Scikit-learn · Pandas · NumPy · Data Analysis · Data Visualization</sub>
+  <img src="https://skillicons.dev/icons?i=pytorch" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Data_Analysis-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/Data_Visualization-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/Generative_AI-555555?style=flat-square" />
 </p>
 
+<h3 align="center">Automation & LLMs</h3>
 <p align="center">
-  <b>Automation & LLMs</b><br><br>
-  <sub>n8n · Ollama · LangChain · REST APIs</sub>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" />
 </p>
 
+<h3 align="center">Databases & Big Data</h3>
 <p align="center">
-  <b>Databases & Big Data</b><br><br>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,oracle,cassandra,neo4j,hadoop&theme=dark" />
-  <br>
-  <sub>SQL · HDFS · MapReduce</sub>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,cassandra,neo4j" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-555555?style=flat-square" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Hadoop-FFCC33?style=flat-square&logo=apachehadoop&logoColor=black" />
+  <img src="https://img.shields.io/badge/HDFS-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/MapReduce-555555?style=flat-square" />
 </p>
 
+<h3 align="center">Tools & Platforms</h3>
 <p align="center">
-  <b>Tools & Environments</b><br><br>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux&theme=dark" />
-  <br>
-  <sub>RStudio · Google Colab · VirtualBox · Canva · Android Studio</sub>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,canva" />
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" />
+  <img src="https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=rstudio&logoColor=white" />
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white" />
 </p>
 
+<h3 align="center">Software Engineering</h3>
 <p align="center">
-  <b>Modeling & Methodologies</b><br><br>
-  <sub>UML · Agile Methodology · JSON · XML</sub>
+  <img src="https://img.shields.io/badge/UML-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/Agile_Methodology-555555?style=flat-square" />
 </p>
+
 
 
 
