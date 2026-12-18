@@ -1,8 +1,5 @@
 ## Hi there 👋
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.png">
-  <img alt="Aya Tbini" src="art/header-light.png">
-</picture>
+
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 
 <p align="center">
@@ -47,14 +44,14 @@
 <tr>
 <td width="65%" valign="middle">
 
-- 🌸 Hi! I'm **AYA**, a Software Engineering Student.
-- Currently studying Software Engineering and Information Systems and  at **Higher Institute of Computer Science of Mahdia (ISIMa)**.
-- ✦ Passionate about Artificial Intelligence and Full-Stuck Development.
-- ⌘ Exploring Python, Java, Spring Boot, React, SQL, and AI-powered applications.
-- ⟡ Currently learning Agentic AI,Machine Learning, Deep Learning,Data Science.
-- ↳ Working on software engineering projects and exploring semantic search using AI embeddings.
-- ◇ I enjoy solving problems and building useful applications.
-- ⚝ Goal: Deepen my expertise in AI research, and build intelligent solutions that make a difference.
+🌸 Hi! I'm **AYA**, a Software Engineering Student.
+Currently studying Software Engineering and Information Systems and  at **Higher Institute of Computer Science of Mahdia (ISIMa)**.
+✦ Passionate about Artificial Intelligence and Full-Stuck Development.
+⌘ Exploring Python, Java, Spring Boot, React, SQL, and AI-powered applications.
+⟡ Currently learning Agentic AI,Machine Learning, Deep Learning,Data Science.
+↳ Working on software engineering projects and exploring semantic search using AI embeddings.
+◇ I enjoy solving problems and building useful applications.
+⚝ Goal: Deepen my expertise in AI research, and build intelligent solutions that make a difference.
 </td>
 <td width="35%" align="center" valign="middle">
   <img src="art/about-me.png" width="100%" alt="About Me Illustration">
@@ -64,61 +61,51 @@
 
 <br>
 
-<!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
 
-<h2 align="center">୨୧ Tech Stack & Tools</h2>
+<h2 align="center">Tech Stack & Tools</h2>
 
 <p align="center">
-  <b>Languages</b>
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css,sql&theme=light" />
+  <b>Programming Languages</b><br><br>
+  <img src="https://skillicons.dev/icons?i=python,java,php,r,c,js&theme=dark" />
 </p>
 
 <p align="center">
-  <b>Frameworks & Libraries</b>
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=spring,react,nodejs,flask,tailwind&theme=light" />
+  <b>Web & Mobile Development</b><br><br>
+  <img src="https://skillicons.dev/icons?i=html,css,spring,nodejs,react,androidstudio&theme=dark" />
 </p>
 
 <p align="center">
-  <b>Databases & Tools</b>
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,git,github,docker,linux,vscode,idea&theme=light" />
+  <b>AI, Machine Learning & Data</b><br><br>
+  <img src="https://skillicons.dev/icons?i=pytorch,huggingface&theme=dark" />
+  <br>
+  <sub>Scikit-learn · Pandas · NumPy · Data Analysis · Data Visualization</sub>
 </p>
 
 <p align="center">
-  <b>AI & Data</b>
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=light" />
-</p>
-
-<br>
-
-<!-- ═══════════════════════ GITHUB STATS ═══════════════════════ -->
-
-<h2 align="center">୨୧ GitHub Analytics</h2>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&ring_color=EF93C4&include_all_commits=true" alt="GitHub Stats">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" alt="Top Languages">
+  <b>Automation & LLMs</b><br><br>
+  <sub>n8n · Ollama · LangChain · REST APIs</sub>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=dark&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=F8BBD0&currStreakNum=EF93C4&sideNums=EF93C4&dates=F8BBD0" alt="GitHub Streak">
+  <b>Databases & Big Data</b><br><br>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,oracle,cassandra,neo4j,hadoop&theme=dark" />
+  <br>
+  <sub>SQL · HDFS · MapReduce</sub>
 </p>
-
-<br>
-
-<!-- ═══════════════════════ ACTIVITY GRAPH ═══════════════════════ -->
-
-<h2 align="center">୨୧ Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aya77509
-&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph">
+  <b>Tools & Environments</b><br><br>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux&theme=dark" />
+  <br>
+  <sub>RStudio · Google Colab · VirtualBox · Canva · Android Studio</sub>
 </p>
 
-<br>
+<p align="center">
+  <b>Modeling & Methodologies</b><br><br>
+  <sub>UML · Agile Methodology · JSON · XML</sub>
+</p>
+
+
 
 <!-- ═══════════════════════ CONTRIBUTION SNAKE ═══════════════════════ -->
 
@@ -194,9 +181,7 @@ Aya77509
   <a href="https://www.linkedin.com/in/www.linkedin.com/in/aya-tbini/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://www.facebook.com/Aya Tb/">
-    <img src="https://img.shields.io/badge/Facebook-Follow-F8BBD0?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
-  </a>
+ 
   <a href="mailto:aya.tbini77@gmail.com">
     <img src="https://img.shields.io/badge/Email-Say%20Hello-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
