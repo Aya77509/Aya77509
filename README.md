@@ -27,52 +27,47 @@
 
 
 <br>
-
 <!-- ═══════════════════════ ABOUT ME ═══════════════════════ -->
 
 <h2 align="center">୨୧ About Me</h2>
 
 <table align="center" border="0">
-<tr>
-<td width="65%" valign="middle">
+  <tr>
+    <td width="65%" valign="middle" align="center">
 
+      <p>
+        ✦ Passionate about Artificial Intelligence, Machine Learning,
+        Generative AI, and Backend Development.
+      </p>
 
-<h2 align="center">About Me</h2>
+      <p>
+        ⌘ Exploring Python, Java, Spring Boot, React Native, and AI technologies.
+      </p>
 
-<p align="center">
-  <img src="art/about-me.png" width="180" alt="About Me">
-</p>
+      <p>
+        ⟡ Currently learning Deep Learning, Data Science, RAG, and LLMs.
+      </p>
 
+      <p>
+        ↳ Building software engineering projects and exploring
+        AI-powered applications.
+      </p>
 
-<h2 align="center">About Me</h2>
+      <p>
+        ◇ I enjoy solving problems and creating useful applications.
+      </p>
 
-<p align="center">
-  <img src="art/about-me.png" width="180" alt="About Me">
-</p>
+      <p>
+        ⚝ Aspiring to pursue a Master's degree in Artificial Intelligence
+        and develop intelligent solutions.
+      </p>
 
-<p align="center">
-  ✦ Passionate about Artificial Intelligence, Machine Learning,
-  Generative AI, and Backend Development.
-  <br><br>
-  ⌘ Exploring Python, Java, Spring Boot, React Native, and AI technologies.
-  <br><br>
-  ⟡ Currently learning Deep Learning, Data Science, RAG, and LLMs.
-  <br><br>
-  ↳ Working on software engineering projects and exploring
-  AI-powered applications.
-  <br><br>
-  ◇ I enjoy solving problems and building useful applications.
-  <br><br>
-  ⚝ Aspiring to pursue a Master's degree in Artificial Intelligence
-  and develop intelligent solutions.
-</p>
+    </td>
 
-
-</td>
-<td width="35%" align="center" valign="middle">
-  <img src="art/about-me.png" width="100%" alt="About Me Illustration">
-</td>
-</tr>
+    <td width="35%" align="center" valign="middle">
+      <img src="art/about-me.png" width="220" alt="About Me Illustration">
+    </td>
+  </tr>
 </table>
 
 <br>
