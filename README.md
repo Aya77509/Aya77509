@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 
@@ -15,7 +15,7 @@
 </h1>
 
 <h3 align="center">
-  Software Engineering | Full-Stuck Dev & AI 
+  Software Engineering
 </h3>
 
 <p align="center">
@@ -51,6 +51,13 @@
   <img src="art/about-me.png" width="180" alt="About Me">
 </p>
 
+
+<h2 align="center">About Me</h2>
+
+<p align="center">
+  <img src="art/about-me.png" width="180" alt="About Me">
+</p>
+
 <p align="center">
   ✦ Passionate about Artificial Intelligence, Machine Learning,
   Generative AI, and Backend Development.
@@ -67,6 +74,7 @@
   ⚝ Aspiring to pursue a Master's degree in Artificial Intelligence
   and develop intelligent solutions.
 </p>
+
 
 </td>
 <td width="35%" align="center" valign="middle">
