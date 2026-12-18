@@ -10,7 +10,7 @@
 </p>
 
 <h1 align="center">
-  Hey there, I'm Aya 
+  Hi ! I'm Aya 
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32">
 </h1>
 
@@ -44,14 +44,30 @@
 <tr>
 <td width="65%" valign="middle">
 
-🌸 Hi! I'm **AYA**, a Software Engineering Student.
-Currently studying Software Engineering and Information Systems and  at **Higher Institute of Computer Science of Mahdia (ISIMa)**.
-✦ Passionate about Artificial Intelligence and Full-Stuck Development.
-⌘ Exploring Python, Java, Spring Boot, React, SQL, and AI-powered applications.
-⟡ Currently learning Agentic AI,Machine Learning, Deep Learning,Data Science.
-↳ Working on software engineering projects and exploring semantic search using AI embeddings.
-◇ I enjoy solving problems and building useful applications.
-⚝ Goal: Deepen my expertise in AI research, and build intelligent solutions that make a difference.
+
+<h2 align="center">About Me</h2>
+
+<p align="center">
+  <img src="art/about-me.png" width="180" alt="About Me">
+</p>
+
+<p align="center">
+  ✦ Passionate about Artificial Intelligence, Machine Learning,
+  Generative AI, and Backend Development.
+  <br><br>
+  ⌘ Exploring Python, Java, Spring Boot, React Native, and AI technologies.
+  <br><br>
+  ⟡ Currently learning Deep Learning, Data Science, RAG, and LLMs.
+  <br><br>
+  ↳ Working on software engineering projects and exploring
+  AI-powered applications.
+  <br><br>
+  ◇ I enjoy solving problems and building useful applications.
+  <br><br>
+  ⚝ Aspiring to pursue a Master's degree in Artificial Intelligence
+  and develop intelligent solutions.
+</p>
+
 </td>
 <td width="35%" align="center" valign="middle">
   <img src="art/about-me.png" width="100%" alt="About Me Illustration">
