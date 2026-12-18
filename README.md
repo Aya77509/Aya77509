@@ -27,50 +27,37 @@
 
 
 <br>
-<!-- ═══════════════════════ ABOUT ME ═══════════════════════ -->
+<!-- ABOUT ME -->
 
 <h2 align="center">୨୧ About Me</h2>
 
 <table align="center" border="0">
   <tr>
-    <td width="65%" valign="middle" align="center">
-
-      <p>
-        ✦ Passionate about Artificial Intelligence, Machine Learning,
-        Generative AI, and Backend Development.
+    <td width="65%" valign="middle">
+      <p align="left">
+        ✦ Passionate about Artificial Intelligence, Machine Learning, Generative AI, and Backend Development.
       </p>
-
-      <p>
+      <p align="left">
         ⌘ Exploring Python, Java, Spring Boot, React Native, and AI technologies.
       </p>
-
-      <p>
+      <p align="left">
         ⟡ Currently learning Deep Learning, Data Science, RAG, and LLMs.
       </p>
-
-      <p>
-        ↳ Building software engineering projects and exploring
-        AI-powered applications.
+      <p align="left">
+        ↳ Building software engineering projects and exploring AI-powered applications.
       </p>
-
-      <p>
+      <p align="left">
         ◇ I enjoy solving problems and creating useful applications.
       </p>
-
-      <p>
-        ⚝ Aspiring to pursue a Master's degree in Artificial Intelligence
-        and develop intelligent solutions.
+      <p align="left">
+        ⚝ Aspiring to pursue a Master's degree in Artificial Intelligence and develop intelligent solutions.
       </p>
-
     </td>
-
     <td width="35%" align="center" valign="middle">
       <img src="art/about-me.png" width="220" alt="About Me Illustration">
     </td>
   </tr>
 </table>
-
-<br>
 
 
 <h2 align="center">Tech Stack & Tools</h2>
