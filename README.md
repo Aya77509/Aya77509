@@ -219,7 +219,7 @@ Aya77509
 </p>
 
 <p align="center">
-  <i>♡ Thanks for visiting my little corner of GitHub! ♡</i>
+  <i>♡ Thanks for visiting my  GitHub! ♡</i>
 </p>
 
 <p align="center">
